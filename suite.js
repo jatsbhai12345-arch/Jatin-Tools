@@ -1,1 +1,0 @@
-(()=>{const bar=document.createElement('div');bar.id='jt-suite-bar';bar.innerHTML='<a href="../">← Jatin Tools</a><small>Built by Mr. Jatin Baraiya</small>';function mount(){if(!document.getElementById(bar.id))document.body.prepend(bar)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount()})();
