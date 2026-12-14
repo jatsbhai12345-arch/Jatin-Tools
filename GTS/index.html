@@ -155,7 +155,7 @@ tr:hover td{background:var(--sur2);}
 #fbar a{color:var(--gold);font-weight:600;}
 @media print{#sb,#tb,#fbar,#tc,.mo,#iab{display:none!important;}#mn{margin-left:0!important;}body{background:#fff;}.pg{display:none!important;}.pg.act{display:block!important;}}
 </style>
-</head>
+<link rel="stylesheet" href="../suite.css"></head>
 <body>
 <div id="app">
 <nav id="sb">
@@ -960,7 +960,7 @@ ${d.terms?`<div style="margin-bottom:9px;font-size:11px;color:#555;"><strong sty
 function printInv(){
   const html=document.getElementById('invprev').innerHTML;
   const w=window.open('','_blank','width=900,height=700');
-  w.document.write(`<!DOCTYPE html><html><head><meta charset="UTF-8"/><title>Invoice</title><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Slab:wght@400;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet"/><style>body{margin:0;padding:20px;background:#fff;}@media print{body{padding:0;}}</style></head><body>${html}</body></html>`);
+  w.document.write(`<!DOCTYPE html><html><head><meta charset="UTF-8"/><title>Invoice</title><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Slab:wght@400;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet"/><style>body{margin:0;padding:20px;background:#fff;}@media print{body{padding:0;}}</style></head><body>${html}<script src="../suite.js"></script></body></html>`);
   w.document.close();setTimeout(()=>w.print(),700);
 }
 
