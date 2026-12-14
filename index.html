@@ -24,8 +24,8 @@
       --surface-hover: #1a1a22;
       --border: rgba(255,255,255,0.06);
       --border-hover: rgba(255,255,255,0.12);
-      --text: #e4e4e7;
-      --text-muted: #71717a;
+      --text: #f4f4f5;
+      --text-muted: #b9bac5;
       --accent: #6366f1;
       --accent-soft: rgba(99,102,241,0.1);
     }
@@ -83,12 +83,12 @@
 
     .card-body { flex: 1; min-width: 0; }
     .card-name { font-size: 14px; font-weight: 600; letter-spacing: -0.01em; }
-    .card-desc { font-size: 13px; color: var(--text-muted); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .card-desc { font-size: 14px; font-weight: 400; line-height: 1.45; color: var(--text-muted); margin-top: 3px; overflow-wrap: anywhere; }
 
     .card-arrow { flex-shrink: 0; color: var(--text-muted); font-size: 16px; transition: transform .15s, color .15s; }
     .card:hover .card-arrow { transform: translateX(2px); color: var(--text); }
 
-    footer { padding: 24px; text-align: center; color: var(--text-muted); font-size: 12px; border-top: 1px solid var(--border); }
+    footer { padding: 24px; text-align: center; color: var(--text-muted); font-size: 13px; font-weight: 500; border-top: 1px solid var(--border); }
 
     @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
 
@@ -120,7 +120,7 @@
     </section>
   </main>
 
-  <footer>Built by Smit Parekh</footer>
+  <footer>Maintained by Jatin</footer>
 
   <script>
     const tools = [
