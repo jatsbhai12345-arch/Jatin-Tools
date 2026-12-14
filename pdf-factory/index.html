@@ -227,7 +227,7 @@ input[type="color"]{height:38px;border:none;border-radius:7px;cursor:pointer;pad
   .frow.c2{grid-template-columns:1fr 1fr}
 }
 </style>
-</head>
+<link rel="stylesheet" href="../suite.css"></head>
 <body>
 
 <!-- HEADER -->
@@ -710,7 +710,7 @@ async function doCompare(){
 async function rndToCanvas(pdf,pn,id,sc){const pg=await pdf.getPage(pn);const vp=pg.getViewport({scale:sc});const cv=document.getElementById(id);cv.width=vp.width;cv.height=vp.height;await pg.render({canvasContext:cv.getContext('2d'),viewport:vp}).promise}
 
 // ── HTML TO PDF ───────────────────────────────────────────────────
-function doHtmlToPdf(){const h=document.getElementById('htmlSrc')?.value?.trim();if(!h){toast('Paste HTML content','err');return}const w=window.open('','_blank');w.document.write(`<!DOCTYPE html><html><head><style>body{font-family:Arial,sans-serif;margin:24px;line-height:1.6}@media print{body{margin:0}}</style></head><body>${h}</body></html>`);w.document.close();setTimeout(()=>w.print(),600)}
+function doHtmlToPdf(){const h=document.getElementById('htmlSrc')?.value?.trim();if(!h){toast('Paste HTML content','err');return}const w=window.open('','_blank');w.document.write(`<!DOCTYPE html><html><head><style>body{font-family:Arial,sans-serif;margin:24px;line-height:1.6}@media print{body{margin:0}}</style></head><body>${h}<script src="../suite.js"></script></body></html>`);w.document.close();setTimeout(()=>w.print(),600)}
 
 // ── MAIN DISPATCHER ───────────────────────────────────────────────
 async function run(id){
