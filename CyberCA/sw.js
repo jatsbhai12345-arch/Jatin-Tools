@@ -1,4 +1,4 @@
-const CACHE_NAME = "cybershield-lab-v1";
+const CACHE_NAME = "cybershield-lab-jatin-v2";
 const ASSETS = [
   "./",
   "./index.html",

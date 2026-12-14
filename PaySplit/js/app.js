@@ -1,8 +1,8 @@
 /**
  * PaySplit – app.js
  * UPI Payment Splitter PWA
- * Author: Smit Parekh
- * https://www.youtube.com/@TheParekhShow
+ * Maintainer: Jatin
+ * https://jatsbhai12345-arch.github.io/Jatin-Tools/
  *
  * All monetary calculations use integer paise (1 INR = 100 paise)
  * to prevent floating-point rounding errors.
@@ -476,7 +476,7 @@ function buildTextSummary(cards, payeeName) {
   const lines = [
     '============================',
     '  PaySplit – Payment Summary',
-    '  by Smit Parekh',
+    '  by Jatin Tool',
     '============================',
     '',
     `Payee: ${payeeName}`,
@@ -500,7 +500,7 @@ function buildTextSummary(cards, payeeName) {
    SHARE
    ============================================================ */
 async function sharePayment(cards, payeeName, totalPaise) {
-  const text = `PaySplit – ${formatINR(totalPaise)} split into ${cards.length} payments\nPayee: ${payeeName}\nGenerated via PaySplit by Smit Parekh`;
+  const text = `PaySplit – ${formatINR(totalPaise)} split into ${cards.length} payments\nPayee: ${payeeName}\nGenerated via PaySplit by Jatin Tool`;
   if (navigator.share) {
     try {
       await navigator.share({ title: 'PaySplit Payment', text });

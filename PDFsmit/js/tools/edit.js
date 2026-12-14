@@ -1093,8 +1093,8 @@
           d.setAuthor(author.value || '');
           d.setSubject(subject.value || '');
           d.setKeywords(keywords.value ? keywords.value.split(/\s*,\s*/).filter(Boolean) : []);
-          d.setCreator(creator.value || 'The PDF Factory by Smit Parekh');
-          d.setProducer(producer.value || 'The PDF Factory by Smit Parekh');
+          d.setCreator(creator.value || 'The PDF Factory by Jatin Tool');
+          d.setProducer(producer.value || 'The PDF Factory by Jatin Tool');
         }
         d.setModificationDate(new Date());
         const bytes = await d.save({ useObjectStreams: true });

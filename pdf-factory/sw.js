@@ -1,8 +1,8 @@
-// The PDF Factory — service worker (by Smit Parekh)
+// The PDF Factory — service worker (by Jatin Tool)
 // Caches the app shell + the CDN libraries it depends on, so the app
 // keeps working fully offline once it has been opened at least once.
 
-const CACHE_NAME = 'pdf-factory-v1';
+const CACHE_NAME = 'jatin-pdf-factory-legacy-v2';
 
 const APP_SHELL = [
   './',

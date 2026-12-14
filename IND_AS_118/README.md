@@ -1,4 +1,4 @@
-# Smit FinStat PRO
+# Jatin FinStat PRO
 ### Ind AS 118 Financial Statement Generator & CA Workstation
 **Compliant with MCA-Notified Ind AS 118 (Presentation and Disclosure in Financial Statements)**
 *Replaces applicable presentation requirements of Ind AS 1*
@@ -7,7 +7,7 @@
 
 ## 🏛️ Executive Summary
 
-**Smit FinStat PRO** is a professional, client-side, single-page application and Progressive Web App (PWA) tailored specifically for Indian Chartered Accountants (CAs), CFOs, financial controllers, and statutory auditors. 
+**Jatin FinStat PRO** is a professional, client-side, single-page application and Progressive Web App (PWA) tailored specifically for Indian Chartered Accountants (CAs), CFOs, financial controllers, and statutory auditors. 
 
 It imports two-year comparative Trial Balance data (CSV, XLS, XLSX) and compiles compliant financial statements under the newly notified standard: **Ind AS 118 – Presentation and Disclosure in Financial Statements** (the Indian equivalent of IFRS 18), fully replacing the presentation architecture of Ind AS 1.
 
@@ -55,7 +55,7 @@ Ind AS 118 mandates special classification when an entity's primary business act
 | **Financial Services & Lending (NBFC / Lenders)** | Interest income in Investing; Borrowing interest in Financing | **Both Interest Income from customers and Borrowing Costs funding lending are classified in the OPERATING Category** (Reflecting Net Interest Margin). |
 | **Investment Holding / Asset Management** | Returns on investments in Investing | **Dividend, Interest, Rental Income, and Fair Value Gains are classified in the OPERATING Category**. |
 
-*Smit FinStat PRO includes an interactive selector on the Setup tab to toggle this framework instantly, re-indexing all line items and subtotals in real time.*
+*Jatin FinStat PRO includes an interactive selector on the Setup tab to toggle this framework instantly, re-indexing all line items and subtotals in real time.*
 
 ---
 
@@ -189,4 +189,4 @@ To deploy to GitHub Pages:
 
 ## ⚖️ Disclaimer
 
-*Smit FinStat PRO is a financial statement presentation and disaggregation accelerator compliant with Ind AS 118. While the tool automates classification and mathematical validations, statutory presentation remains subject to professional CA judgment, accounting policies, and note disclosures under applicable Schedule III and ICAI Guidance Notes.*
+*Jatin FinStat PRO is a financial statement presentation and disaggregation accelerator compliant with Ind AS 118. While the tool automates classification and mathematical validations, statutory presentation remains subject to professional CA judgment, accounting policies, and note disclosures under applicable Schedule III and ICAI Guidance Notes.*

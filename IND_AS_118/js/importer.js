@@ -1,5 +1,5 @@
 /**
- * Smit FinStat PRO - Multi-Format Importer & Data Sanitizer
+ * Jatin FinStat PRO - Multi-Format Importer & Data Sanitizer
  * Supports CSV, XLS, XLSX imports (single 2-year TB, dual-year separate files, and clipboard paste)
  * Intelligent column auto-detection, cleaning, duplicate detection, dual-year merging, and trial balance summation.
  */

@@ -1,7 +1,7 @@
 {
   "name": "CyberShield Lab - CA Final ITT Cyber Security Simulator",
   "short_name": "CyberShield Lab",
-  "description": "Interactive Cyber Security simulation tool for CA Final Advanced ITT students, by Smit Parekh",
+  "description": "Interactive Cyber Security simulation tool for CA Final Advanced ITT students, by Jatin Tool",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

@@ -135,7 +135,7 @@
     ctx.body.appendChild(el('div', {
       html:
         '<p style="line-height:1.75;font-size:14px">' +
-        '<b>The PDF Factory</b> was built by <b>Smit Parekh</b> so that Indian businesses and individuals can process ' +
+        '<b>The PDF Factory</b> is maintained by <b>Jatin</b> so that Indian businesses and individuals can process ' +
         'documents without ever sending them to a server — keeping you comfortably on the right side of the ' +
         '<b>Digital Personal Data Protection Act</b>.</p>' +
         '<ul style="line-height:1.9;font-size:14px">' +
@@ -145,7 +145,7 @@
         '<li>Open the DevTools Network tab and watch — you will see zero file traffic.</li>' +
         '</ul>' +
         '<p style="font-size:14px">Libraries used: pdf-lib, PDF.js, JSZip, SheetJS, docx, PptxGenJS, Mammoth and Tesseract.js — all MIT/Apache licensed.</p>' +
-        '<p style="font-size:14px">More tutorials on <a style="color:#e2231a;font-weight:600" href="https://www.youtube.com/@TheParekhShow" target="_blank" rel="noopener">youtube.com/@TheParekhShow</a></p>'
+        '<p style="font-size:14px">More tools on <a style="color:#e2231a;font-weight:600" href="https://jatsbhai12345-arch.github.io/Jatin-Tools/" target="_blank" rel="noopener">Jatin Tool</a></p>'
     }));
     F.footBtns(ctx.foot, {});
   });
@@ -195,6 +195,6 @@
     }
   }, 2500);
 
-  console.log('%cThe PDF Factory%c by Smit Parekh — ' + F.TOOLS.length + ' tools ready.',
+  console.log('%cThe PDF Factory%c by Jatin Tool — ' + F.TOOLS.length + ' tools ready.',
     'font-weight:900;color:#e2231a;font-size:14px', 'color:#888');
 })();

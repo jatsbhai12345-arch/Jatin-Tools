@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pdf-factory-v1';
+const CACHE_NAME = 'jatin-aica-pdf-v2';
 const APP_SHELL = [
   './base%20tool.html',
   './manifest.webmanifest',

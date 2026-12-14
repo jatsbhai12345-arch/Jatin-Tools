@@ -1,7 +1,7 @@
 {
   "name": "Contact Card QR",
   "short_name": "Card QR",
-  "description": "Turn your contact details into a polished contact card and a scannable QR code. Created by Smit Parekh.",
+  "description": "Turn your contact details into a polished contact card and a scannable QR code. Maintained by Jatin.",
   "id": "./",
   "start_url": "./index.html",
   "scope": "./",

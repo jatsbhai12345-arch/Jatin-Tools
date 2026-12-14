@@ -14,7 +14,7 @@ def embed_samples():
     nbfc_rows = read_csv_data('sample-data/sample_tb_nbfc_lending_2yr.csv')
 
     content = f"""/**
- * Smit FinStat PRO - Embedded Sample Datasets for instant 1-click test drive
+ * Jatin FinStat PRO - Embedded Sample Datasets for instant 1-click test drive
  */
 
 const EmbeddedSamples = {{

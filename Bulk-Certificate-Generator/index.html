@@ -821,8 +821,8 @@ code{font-family:var(--mono);background:var(--bg-sunken);padding:1px 5px;border-
 
   <footer class="app-footer">
     <div class="footer-inner">
-      <span>CertForge — Bulk Certificate Studio · Created by <strong>Smit Parekh</strong></span>
-      <a href="https://www.youtube.com/@TheParekhShow" target="_blank" rel="noopener">youtube.com/@TheParekhShow</a>
+      <span>CertForge — Bulk Certificate Studio · Maintained by <strong>Jatin</strong></span>
+      <a href="https://jatsbhai12345-arch.github.io/Jatin-Tools/" target="_blank" rel="noopener">Jatin Tool</a>
     </div>
   </footer>
 
@@ -1627,7 +1627,7 @@ function downloadBlob(blob, filename){
   // ---- 3. Register an inline service worker (offline shell caching) ----
   if('serviceWorker' in navigator){
     const swSource = `
-      const CACHE = 'certforge-v1';
+      const CACHE = 'certforge-jatin-v2';
       self.addEventListener('install', e => { self.skipWaiting(); });
       self.addEventListener('activate', e => { self.clients.claim(); });
       self.addEventListener('fetch', e => {

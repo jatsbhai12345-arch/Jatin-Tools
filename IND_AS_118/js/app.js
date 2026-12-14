@@ -1,5 +1,5 @@
 /**
- * Smit FinStat PRO - Application Controller & State Management
+ * Jatin FinStat PRO - Application Controller & State Management
  * Connects UI, Import, Classification, Calculation Engine, Auditing and Exports.
  */
 

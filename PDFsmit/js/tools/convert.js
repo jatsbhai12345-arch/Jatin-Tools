@@ -80,7 +80,7 @@
           }
           if (!children.length) children.push(new docx.Paragraph({ text: '(no extractable text — the PDF looks scanned)' }));
           const doc = new docx.Document({
-            creator: 'The PDF Factory by Smit Parekh',
+            creator: 'The PDF Factory by Jatin Tool',
             title: F.baseName(f.name),
             sections: [{ properties: {}, children }]
           });
@@ -211,7 +211,7 @@
         const pdf = await F.loadPdfJs(buf);
         const pptx = new PptxGenJS();
         pptx.layout = layout.value === '4x3' ? 'LAYOUT_4x3' : 'LAYOUT_16x9';
-        pptx.author = 'The PDF Factory by Smit Parekh';
+        pptx.author = 'The PDF Factory by Jatin Tool';
         pptx.title = F.baseName(file.name);
         const SW = layout.value === '4x3' ? 10 : 13.333;
         const SH = 7.5;
@@ -913,7 +913,7 @@
         '   <dc:creator><rdf:Seq><rdf:li>' + F.escapeHtml(author) + '</rdf:li></rdf:Seq></dc:creator>\n' +
         '  </rdf:Description>\n' +
         '  <rdf:Description rdf:about="" xmlns:xmp="http://ns.adobe.com/xap/1.0/">\n' +
-        '   <xmp:CreatorTool>The PDF Factory by Smit Parekh</xmp:CreatorTool>\n' +
+        '   <xmp:CreatorTool>The PDF Factory by Jatin Tool</xmp:CreatorTool>\n' +
         '   <xmp:CreateDate>' + now + '</xmp:CreateDate>\n' +
         '   <xmp:ModifyDate>' + now + '</xmp:ModifyDate>\n' +
         '  </rdf:Description>\n' +

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Smit IPO Ready Checker</title>
+<title>Jatin IPO Ready Checker</title>
 <meta name="description" content="SEBI ICDR & SME Exchange IPO eligibility, restated financials, proforma applicability and Basis of Issue Price calculator.">
 <meta name="theme-color" content="#0B2545">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -197,8 +197,8 @@ select.wide, input.wide{width:100%;}
   <div class="brand">
     <div class="brand-seal">SIC</div>
     <div class="brand-text">
-      <h1>Smit IPO Ready Checker</h1>
-      <div class="subtitle">Created by Smit Parekh · <a href="https://www.youtube.com/@TheParekhShow" target="_blank" rel="noopener">youtube.com/@TheParekhShow</a></div>
+      <h1>Jatin IPO Ready Checker</h1>
+      <div class="subtitle">Maintained by Jatin · <a href="https://jatsbhai12345-arch.github.io/Jatin-Tools/" target="_blank" rel="noopener">Jatin Tool</a></div>
     </div>
   </div>
   <div class="top-actions">
@@ -408,9 +408,9 @@ select.wide, input.wide{width:100%;}
   </div>
 
   <div class="footer">
-    <div class="display name">Smit IPO Ready Checker</div>
-    <div>Created by Smit Parekh</div>
-    <div>YouTube: <a href="https://www.youtube.com/@TheParekhShow" target="_blank" rel="noopener">www.youtube.com/@TheParekhShow</a></div>
+    <div class="display name">Jatin IPO Ready Checker</div>
+    <div>Maintained by Jatin</div>
+    <div>Website: <a href="https://jatsbhai12345-arch.github.io/Jatin-Tools/" target="_blank" rel="noopener">Jatin Tool</a></div>
     <div style="margin-top:6px; opacity:.75;">For structuring &amp; educational use only — not a substitute for advice from your Merchant Banker, Statutory Auditor or Legal Counsel.</div>
   </div>
 </div>
@@ -454,7 +454,7 @@ document.querySelectorAll('.tab-btn').forEach(btn=>{
     return c.toDataURL('image/png');
   };
   const manifest = {
-    name:"Smit IPO Ready Checker", short_name:"IPO Ready",
+    name:"Jatin IPO Ready Checker", short_name:"IPO Ready",
     description:"SEBI ICDR & SME exchange IPO eligibility, restated financials and Basis of Issue Price toolkit.",
     start_url:".", scope:".", display:"standalone", background_color:"#0B2545", theme_color:"#0B2545",
     icons:[{src:icon(192),sizes:"192x192",type:"image/png"},{src:icon(512),sizes:"512x512",type:"image/png"}]
@@ -464,7 +464,7 @@ document.querySelectorAll('.tab-btn').forEach(btn=>{
   document.head.appendChild(link);
 
   const swCode = `
-    const CACHE='smit-ipo-ready-v1';
+    const CACHE='jatin-ipo-ready-v2';
     self.addEventListener('install', e=>{ self.skipWaiting(); });
     self.addEventListener('activate', e=>{ self.clients.claim(); });
     self.addEventListener('fetch', e=>{
@@ -506,7 +506,7 @@ document.querySelectorAll('.tab-btn').forEach(btn=>{
 <!-- feature scripts loaded next -->
 <script>
 /* =====================================================================
-   SMIT IPO READY CHECKER — application logic
+   JATIN IPO READY CHECKER — application logic
    ===================================================================== */
 const PERIODS = ['FY1 (oldest)','FY2','FY3 (latest)','Stub Period'];
 const fmt = (n, d=2)=> (isFinite(n) ? n.toLocaleString('en-IN',{maximumFractionDigits:d,minimumFractionDigits:d}) : '–');

@@ -6,7 +6,7 @@
    ============================================================ */
 /* Bump this string on EVERY deploy. The fetch handler is cache-first, so
    without a new version returning visitors keep getting the old files. */
-const VERSION = 'pdf-factory-v1.0.1';
+const VERSION = 'jatin-pdf-factory-v1.0.2';
 const SHELL = VERSION + '-shell';
 const RUNTIME = VERSION + '-runtime';
 

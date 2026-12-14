@@ -1,5 +1,5 @@
 /**
- * Smit FinStat PRO - Multi-Format Export Engine
+ * Jatin FinStat PRO - Multi-Format Export Engine
  * Generates Multi-Sheet Excel (.xlsx), Professional PDF, CSV and Printable Financial Statements.
  */
 
@@ -198,7 +198,7 @@ const FinStatExporter = {
     // 4. MAPPED TRIAL BALANCE & AUDIT TRAIL
     const tbRows = [
       ['FULL MAPPED TRIAL BALANCE WITH IND AS 118 CLASSIFICATION'],
-      [`Exported from Smit FinStat PRO on ${new Date().toLocaleString()}`],
+      [`Exported from Jatin FinStat PRO on ${new Date().toLocaleString()}`],
       [],
       ['Ledger Code', 'Ledger Name', 'CY Debit', 'CY Credit', 'CY Net (Dr-Cr)', 'PY Debit', 'PY Credit', 'PY Net (Dr-Cr)', 'Ind AS 118 Line Item', 'Confidence', 'Manual Override', 'CA Notes']
     ];

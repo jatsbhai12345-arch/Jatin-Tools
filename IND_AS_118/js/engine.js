@@ -1,5 +1,5 @@
 /**
- * Smit FinStat PRO - Ind AS 118 Financial Reporting Engine
+ * Jatin FinStat PRO - Ind AS 118 Financial Reporting Engine
  * Computes Statement of Profit and Loss, Balance Sheet, SOCIE,
  * Supporting Schedules, MPMs, and CA Validations.
  */

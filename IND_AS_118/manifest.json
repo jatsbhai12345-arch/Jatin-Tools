@@ -1,6 +1,6 @@
 {
-  "name": "Smit FinStat PRO - Ind AS 118 Financial Statement Generator",
-  "short_name": "Smit FinStat",
+  "name": "Jatin FinStat PRO - Ind AS 118 Financial Statement Generator",
+  "short_name": "Jatin FinStat",
   "description": "Professional Ind AS 118 Financial Statement Generator for Indian Chartered Accountants. 100% Client-Side Confidential Processing.",
   "start_url": "./index.html",
   "scope": "./",

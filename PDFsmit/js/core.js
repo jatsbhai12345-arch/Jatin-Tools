@@ -1,6 +1,6 @@
 /* ============================================================
    The PDF Factory — core helpers
-   by Smit Parekh
+   by Jatin Tool
    ============================================================ */
 (function () {
   'use strict';
@@ -189,8 +189,8 @@
   };
   F.stamp = function (doc) {
     try {
-      doc.setProducer('The PDF Factory by Smit Parekh');
-      doc.setCreator('The PDF Factory by Smit Parekh');
+      doc.setProducer('The PDF Factory by Jatin Tool');
+      doc.setCreator('The PDF Factory by Jatin Tool');
       doc.setModificationDate(new Date());
     } catch (e) { /* ignore */ }
     return doc;

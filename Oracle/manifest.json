@@ -1,7 +1,7 @@
 {
   "name": "Oracle Fusion P2P & O2C Simulator",
   "short_name": "Fusion Sim",
-  "description": "Interactive classroom simulation of Oracle Fusion Applications Procure-to-Pay and Order-to-Cash cycles. Created by Smit Parekh.",
+  "description": "Interactive classroom simulation of Oracle Fusion Applications Procure-to-Pay and Order-to-Cash cycles. Maintained by Jatin.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

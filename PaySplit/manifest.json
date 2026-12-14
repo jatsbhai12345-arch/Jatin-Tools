@@ -1,7 +1,7 @@
 {
   "name": "PaySplit – UPI Payment Splitter",
   "short_name": "PaySplit",
-  "description": "Split UPI payments and generate multiple QR codes instantly. By Smit Parekh.",
+  "description": "Split UPI payments and generate multiple QR codes instantly. Maintained by Jatin.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

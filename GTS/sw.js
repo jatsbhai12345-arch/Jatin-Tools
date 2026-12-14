@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gold-billing-v1';
+const CACHE_NAME = 'gold-billing-jatin-v2';
 const ASSETS = [
   './',
   './index.html',

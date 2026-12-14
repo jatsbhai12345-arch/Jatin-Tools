@@ -1,4 +1,4 @@
-# The PDF Factory — by Smit Parekh
+# The PDF Factory — by Jatin Tool
 
 A 40-tool PDF toolkit that runs 100% in the browser (merge, split, compress,
 convert, sign, watermark, OCR, and more). No server, no uploads — and now

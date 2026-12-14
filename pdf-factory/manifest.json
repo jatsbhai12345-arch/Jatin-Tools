@@ -1,7 +1,7 @@
 {
-  "name": "The PDF Factory — by Smit Parekh",
+  "name": "The PDF Factory — by Jatin Tool",
   "short_name": "PDF Factory",
-  "description": "40 PDF tools — merge, split, compress, convert, sign, watermark and more. Runs 100% offline in your browser. Created by Smit Parekh.",
+  "description": "40 PDF tools — merge, split, compress, convert, sign, watermark and more. Runs 100% offline in your browser. Maintained by Jatin.",
   "id": ".",
   "start_url": ".",
   "scope": ".",

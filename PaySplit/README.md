@@ -1,6 +1,6 @@
 # PaySplit – UPI Payment Splitter PWA
 
-**Created by Smit Parekh** · [youtube.com/@TheParekhShow](https://www.youtube.com/@TheParekhShow)
+**Maintained by Jatin** · [Jatin Tool](https://jatsbhai12345-arch.github.io/Jatin-Tools/)
 
 A production-quality Progressive Web App that lets you split any UPI payment into multiple individual QR codes — each with the exact allocated amount, fully transparent and user-authorised.
 
@@ -130,7 +130,7 @@ No React, Vue, Angular, Node.js, or backend dependencies.
 
 ---
 
-*PaySplit by Smit Parekh · [youtube.com/@TheParekhShow](https://www.youtube.com/@TheParekhShow)*
+*PaySplit by Jatin Tool · [Jatin Tool](https://jatsbhai12345-arch.github.io/Jatin-Tools/)*
 
 
 for git push

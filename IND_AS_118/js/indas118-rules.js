@@ -1,5 +1,5 @@
 /**
- * Smit FinStat PRO - Ind AS 118 Accounting Rules Engine & Master Taxonomy
+ * Jatin FinStat PRO - Ind AS 118 Accounting Rules Engine & Master Taxonomy
  * Compliant with MCA-notified Ind AS 118 (Presentation and Disclosure in Financial Statements)
  * Replaces Ind AS 1 presentation requirements.
  */

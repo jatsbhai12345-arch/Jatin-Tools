@@ -1,5 +1,5 @@
-/* Contact Card QR - service worker. Created by Smit Parekh. */
-const CACHE = 'contact-card-qr-v1';
+/* Contact Card QR - service worker. Maintained by Jatin. */
+const CACHE = 'contact-card-qr-jatin-v2';
 const SHELL = [
   './',
   './index.html',

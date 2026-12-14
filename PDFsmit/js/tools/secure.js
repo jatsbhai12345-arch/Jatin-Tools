@@ -1288,7 +1288,7 @@
           F.footBtns(foot, {
             action: 'Save report', actionIcon: 'download',
             onAction: () => {
-              const txt = 'PDF Inspection Report — The PDF Factory by Smit Parekh\n' +
+              const txt = 'PDF Inspection Report — The PDF Factory by Jatin Tool\n' +
                 'Generated: ' + new Date().toLocaleString() + '\n\n' +
                 rows.map((r) => r[0] + ': ' + r[1]).join('\n');
               F.saveBlob(new Blob([txt], { type: 'text/plain;charset=utf-8' }), F.baseName(file.name) + '_report.txt');

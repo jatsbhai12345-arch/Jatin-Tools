@@ -1,9 +1,9 @@
 /**
- * Smit FinStat PRO - Service Worker for 100% Offline PWA Capability
+ * Jatin FinStat PRO - Service Worker for 100% Offline PWA Capability
  * Caches all application code, stylesheets, fonts, and local vendor libraries.
  */
 
-const CACHE_NAME = 'smit-finstat-pro-v1.0.0';
+const CACHE_NAME = 'jatin-finstat-pro-v1.0.1';
 
 const ASSETS_TO_CACHE = [
   './',

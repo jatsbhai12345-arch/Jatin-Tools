@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Expense Reimbursement Voucher Generator – Smit Parekh</title>
-<meta name="description" content="Expense Reimbursement Voucher Generator for Smit Parekh – Freelance Faculty / Trainer. Created by Smit Parekh.">
+<title>Expense Reimbursement Voucher Generator – Jatin</title>
+<meta name="description" content="Expense Reimbursement Voucher Generator for Jatin. Maintained by Jatin.">
 <meta name="theme-color" content="#0b2a5b">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -246,8 +246,8 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent-2);box-shadow:
 <header class="topbar">
   <div>
     <h1>Expense Reimbursement Voucher Generator</h1>
-    <div class="sub">For Smit Parekh – Freelance Faculty / Trainer</div>
-    <div class="credit">Created by Smit Parekh</div>
+    <div class="sub">For Jatin</div>
+    <div class="credit">Maintained by Jatin</div>
   </div>
   <div class="top-actions">
     <button class="btn ghost-light" id="installBtn" type="button">⬇ Install App</button>
@@ -434,8 +434,8 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent-2);box-shadow:
 </main>
 
 <footer class="app-footer">
-  Created by Smit Parekh &nbsp;|&nbsp;
-  YouTube: <a href="https://www.youtube.com/@TheParekhShow" target="_blank" rel="noopener">www.youtube.com/@TheParekhShow</a>
+  Maintained by Jatin &nbsp;|&nbsp;
+  Website: <a href="https://jatsbhai12345-arch.github.io/Jatin-Tools/" target="_blank" rel="noopener">Jatin Tool</a>
 </footer>
 
 <!-- Print root (populated at print time) -->
@@ -520,9 +520,9 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent-2);box-shadow:
 
   const startUrl = (location.protocol==='http:'||location.protocol==='https:') ? location.href.split('#')[0] : '.';
   const manifest={
-    name:'Expense Reimbursement Voucher Generator – Smit Parekh',
+    name:'Expense Reimbursement Voucher Generator – Jatin',
     short_name:'Voucher Gen',
-    description:'Expense Reimbursement Voucher Generator. Created by Smit Parekh.',
+    description:'Expense Reimbursement Voucher Generator. Maintained by Jatin.',
     start_url:startUrl, scope:startUrl.replace(/[^\/]*$/,''),
     display:'standalone', orientation:'any',
     background_color:'#f3f5f9', theme_color:'#0b2a5b',
@@ -540,7 +540,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent-2);box-shadow:
   // ---- Service worker (works when hosted on https / localhost) ----
   if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost')){
     const swCode=`
-      const CACHE='erv-smit-parekh-v1';
+      const CACHE='erv-jatin-v2';
       self.addEventListener('install',e=>{self.skipWaiting();});
       self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n!==CACHE).map(n=>caches.delete(n)))).then(()=>self.clients.claim()));});
       self.addEventListener('fetch',e=>{
@@ -692,8 +692,8 @@ function saveProfile(){
 }
 function loadProfile(){
   let p=null; try{p=JSON.parse(localStorage.getItem(LS_PROFILE)||'null');}catch(e){}
-  $('cName').value=(p&&p.cName)||'Smit Parekh';
-  $('cOcc').value=(p&&p.cOcc)||'Freelance Faculty / Trainer';
+  $('cName').value=(p&&p.cName)||'Jatin';
+  $('cOcc').value=(p&&p.cOcc)||'';
   ['cAddr','cMobile','cEmail','cPan','cGstin','cBank'].forEach(f=>$(f).value=(p&&p[f])||'');
 }
 
@@ -1033,7 +1033,7 @@ async function exportPDF(){
     const {jsPDF}=window.jspdf;
     const pdf=new jsPDF({orientation:'portrait',unit:'mm',format:'a4',compress:true});
     pdf.addImage(canvas.toDataURL('image/jpeg',0.95),'JPEG',0,0,210,297,undefined,'FAST');
-    pdf.setProperties({title:'Expense Reimbursement Voucher '+($('vNo').value||''),author:$('cName').value||'Smit Parekh',creator:'Created by Smit Parekh'});
+    pdf.setProperties({title:'Expense Reimbursement Voucher '+($('vNo').value||''),author:$('cName').value||'Jatin',creator:'Maintained by Jatin'});
     pdf.save(fileBase('Expense_Reimbursement_Voucher')+'.pdf');
     bumpSeqIfUsed(); toast('PDF exported successfully','ok');
   }catch(err){
@@ -1101,7 +1101,7 @@ async function exportExcel(){
     push([]);
     t=push(['Amount in Words',amountInWords(c.net)]); boldCells.push({r:t,c:0}); merges.push({s:{r:t,c:1},e:{r:t,c:5}});
     push([]);
-    t=push(['Created by Smit Parekh  |  YouTube: www.youtube.com/@TheParekhShow']); merges.push({s:{r:t,c:0},e:{r:t,c:5}});
+    t=push(['Maintained by Jatin  |  Website: Jatin Tool']); merges.push({s:{r:t,c:0},e:{r:t,c:5}});
 
     const ws=X.utils.aoa_to_sheet(aoa);
     ws['!cols']=[{wch:24},{wch:14},{wch:22},{wch:44},{wch:22},{wch:16}];
@@ -1119,7 +1119,7 @@ async function exportExcel(){
     const sub=addr(1,0); if(ws[sub])ws[sub].s={alignment:{horizontal:'center'},font:{italic:true,color:{rgb:'555555'}}};
     ws['!rows']=aoa.map(()=>({hpt:18}));
     const wb=X.utils.book_new(); X.utils.book_append_sheet(wb,ws,'Voucher');
-    wb.Props={Title:'Expense Reimbursement '+($('vNo').value||''),Author:$('cName').value||'Smit Parekh',Company:'Created by Smit Parekh'};
+    wb.Props={Title:'Expense Reimbursement '+($('vNo').value||''),Author:$('cName').value||'Jatin',Company:'Maintained by Jatin'};
     X.writeFile(wb,fileBase('Expense_Reimbursement')+'.xlsx');
     bumpSeqIfUsed(); toast('Excel exported successfully','ok');
   }catch(err){

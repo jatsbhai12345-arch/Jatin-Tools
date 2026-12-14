@@ -1,10 +1,10 @@
 /**
  * PaySplit – service-worker.js
  * Offline-capable App Shell caching strategy
- * Author: Smit Parekh
+ * Maintainer: Jatin
  */
 
-const CACHE_NAME = 'paysplit-v1.0.0';
+const CACHE_NAME = 'paysplit-jatin-v1.0.1';
 
 // App shell: all files needed to run offline
 const SHELL_ASSETS = [

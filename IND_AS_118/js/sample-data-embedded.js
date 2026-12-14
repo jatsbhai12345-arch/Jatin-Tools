@@ -1,5 +1,5 @@
 /**
- * Smit FinStat PRO - Embedded Sample Datasets for instant 1-click test drive
+ * Jatin FinStat PRO - Embedded Sample Datasets for instant 1-click test drive
  */
 
 const EmbeddedSamples = {

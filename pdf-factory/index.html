@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The PDF Factory — by Smit Parekh</title>
-<meta name="description" content="40 PDF tools — merge, split, compress, convert, sign, watermark and more. 100% offline. Created by Smit Parekh.">
+<title>The PDF Factory — by Jatin Tool</title>
+<meta name="description" content="40 PDF tools — merge, split, compress, convert, sign, watermark and more. 100% offline. Maintained by Jatin.">
 
 <!-- PWA -->
 <link rel="manifest" href="./manifest.json">
@@ -236,7 +236,7 @@ input[type="color"]{height:38px;border:none;border-radius:7px;cursor:pointer;pad
     <div class="logo-mark">🏭</div>
     <div>
       <div class="logo-name">The PDF Factory</div>
-      <div class="logo-by">by Smit Parekh</div>
+      <div class="logo-by">by Jatin Tool</div>
     </div>
   </div>
   <div class="srch">
@@ -269,7 +269,7 @@ input[type="color"]{height:38px;border:none;border-radius:7px;cursor:pointer;pad
 
 <!-- FOOTER -->
 <footer class="ftr">
-  <p>The PDF Factory · Created by <strong>Smit Parekh</strong></p>
+  <p>The PDF Factory · Maintained by <strong>Jatin</strong></p>
   <p class="ftr-sub">100% offline · No data ever leaves your device</p>
 </footer>
 
@@ -951,7 +951,7 @@ async function doP2Csv(){
 async function doPdfA(){
   const bytes=await files[0].arrayBuffer();
   const doc=await PDFLib.PDFDocument.load(bytes,{ignoreEncryption:true});
-  doc.setSubject('PDF/A-1b');doc.setKeywords(['PDF/A','Archival']);doc.setCreator('The PDF Factory by Smit Parekh');
+  doc.setSubject('PDF/A-1b');doc.setKeywords(['PDF/A','Archival']);doc.setCreator('The PDF Factory by Jatin Tool');
   setPrg(90,'Saving…'); savePdf(await doc.save(),files[0].name.replace(/\.pdf$/i,'')+'_pdfa.pdf');
 }
 
@@ -1300,7 +1300,7 @@ async function doNup(){
 async function doPort(){
   const title=document.getElementById('portTitle')?.value||'My PDF Portfolio';
   const out=await PDFLib.PDFDocument.create();
-  out.setTitle(title);out.setCreator('The PDF Factory by Smit Parekh');
+  out.setTitle(title);out.setCreator('The PDF Factory by Jatin Tool');
   const fn=await out.embedFont(PDFLib.StandardFonts.HelveticaBold);
   const fn2=await out.embedFont(PDFLib.StandardFonts.Helvetica);
   const cover=out.addPage();const{width:cw,height:ch}=cover.getSize();
