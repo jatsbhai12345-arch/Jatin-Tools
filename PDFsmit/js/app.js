@@ -145,7 +145,7 @@
         '<li>Open the DevTools Network tab and watch — you will see zero file traffic.</li>' +
         '</ul>' +
         '<p style="font-size:14px">Libraries used: pdf-lib, PDF.js, JSZip, SheetJS, docx, PptxGenJS, Mammoth and Tesseract.js — all MIT/Apache licensed.</p>' +
-        '<p style="font-size:14px">More tools on <a style="color:#e2231a;font-weight:600" href="https://jatsbhai12345-arch.github.io/Jatin-Tools/" target="_blank" rel="noopener">Jatin Tool</a></p>'
+        '<p style="font-size:14px">More tools on <a style="color:var(--brand-fg);font-weight:600" href="https://jatsbhai12345-arch.github.io/Jatin-Tools/" target="_blank" rel="noopener">Jatin Tool</a></p>'
     }));
     F.footBtns(ctx.foot, {});
   });

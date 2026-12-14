@@ -5,10 +5,13 @@
   --shadow:0 1px 2px rgba(16,24,40,.06),0 8px 24px rgba(16,24,40,.07);
   --shadow-lg:0 24px 64px rgba(16,24,40,.18);
   --r:16px; --r-sm:10px; --maxw:1220px;
-  --ok:#0f9d58; --warn:#f4b400; --err:#e2231a;
+  --ok:#0f9d58; --warn:#f4b400; --err:#e2231a; --brand-fg:#b81812;
+  color-scheme:light;
 }
 html[data-theme="dark"]{
-  --bg:#0c1016; --bg2:#121823; --card:#151c28; --ink:#e9eef7; --ink2:#95a1b6;
+  --bg:#0c1016; --bg2:#121823; --card:#151c28; --ink:#f3f7ff; --ink2:#c0ccdf;
+  --accent:#8bb5ff; --ok:#5bdfa2; --warn:#ffd166; --err:#ff8787; --brand-fg:#ff9a90;
+  color-scheme:dark;
   --line:#243043; --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 30px rgba(0,0,0,.35);
   --shadow-lg:0 30px 70px rgba(0,0,0,.6);
 }
@@ -28,6 +31,8 @@ body{
 }
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
 a{color:inherit;text-decoration:none}
+button{color:inherit}
+html[data-theme="dark"] input::placeholder,html[data-theme="dark"] textarea::placeholder{color:var(--ink2);opacity:.85}
 h1,h2,h3,h4{margin:0;font-weight:700;letter-spacing:-.02em}
 kbd{font-family:'Roboto Mono',monospace;font-size:11px;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px;color:var(--ink2);background:var(--bg)}
 
@@ -89,7 +94,7 @@ main{padding:24px 0 70px}
 .cat-head .rule{flex:1;height:1px;background:var(--line)}
 
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(234px,1fr));gap:14px}
-.tool{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+.tool{--tc:var(--accent);position:relative;background:var(--card);color:var(--ink);font-family:inherit;border:1px solid var(--line);border-radius:var(--r);
   padding:18px;cursor:pointer;transition:transform .18s cubic-bezier(.2,.7,.3,1),box-shadow .18s,border-color .18s;
   text-align:left;display:flex;flex-direction:column;gap:10px;overflow:hidden}
 .tool::after{content:'';position:absolute;inset:auto -30px -30px auto;width:110px;height:110px;border-radius:50%;
@@ -101,10 +106,15 @@ main{padding:24px 0 70px}
   background:linear-gradient(140deg,var(--tc),color-mix(in srgb,var(--tc) 62%,#000));
   box-shadow:0 6px 16px color-mix(in srgb,var(--tc) 40%,transparent);position:relative;z-index:1}
 .t-ico .material-icons-round{font-size:24px}
-.tool h3{font-size:15px;font-weight:700;position:relative;z-index:1}
+.tool h3{font-size:15px;font-weight:700;color:var(--ink);position:relative;z-index:1}
 .tool p{margin:0;font-size:12.8px;line-height:1.5;color:var(--ink2);position:relative;z-index:1}
 .badge{position:absolute;top:13px;right:13px;font:700 9.5px Roboto;letter-spacing:.06em;text-transform:uppercase;
   padding:3px 7px;border-radius:6px;background:color-mix(in srgb,var(--tc) 15%,transparent);color:var(--tc);z-index:1}
+/* Keep category badges and icon glyphs legible against every dark card color. */
+html[data-theme="dark"] .badge{color:var(--ink);background:color-mix(in srgb,var(--tc) 22%,var(--card));border:1px solid color-mix(in srgb,var(--tc) 45%,var(--line))}
+html[data-theme="dark"] .t-ico,html[data-theme="dark"] .modal-ico{color:var(--ink);background:color-mix(in srgb,var(--tc,var(--brand)) 32%,var(--bg2))}
+html[data-theme="dark"] .drop .material-icons-round,html[data-theme="dark"] .file-row .material-icons-round.fi,html[data-theme="dark"] .f-links a:hover{color:var(--brand-fg)}
+html[data-theme="dark"] .note.warn .material-icons-round{color:var(--warn)}
 
 .no-results{text-align:center;padding:80px 0;color:var(--ink2)}
 .no-results .material-icons-round{font-size:52px;opacity:.4}

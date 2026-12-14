@@ -50,7 +50,12 @@
         if (k === 'class') n.className = v;
         else if (k === 'html') n.innerHTML = v;
         else if (k === 'text') n.textContent = v;
-        else if (k === 'style' && typeof v === 'object') Object.assign(n.style, v);
+        else if (k === 'style' && typeof v === 'object') {
+          Object.entries(v).forEach(([prop, value]) => {
+            if (prop.startsWith('--')) n.style.setProperty(prop, value);
+            else n.style[prop] = value;
+          });
+        }
         else if (k.slice(0, 2) === 'on' && typeof v === 'function') n.addEventListener(k.slice(2), v);
         else n.setAttribute(k, v === true ? '' : v);
       }
